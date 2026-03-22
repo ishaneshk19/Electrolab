@@ -178,7 +178,7 @@ def page_about() -> None:
         passive circuit math before lab or PCB work.
 
         ---
-        **Author:** add your name · **License:** MIT (see `LICENSE` if you add one)
+        **Author:** Ishanesh Khanal · **License:** MIT (see `LICENSE` if you add one)
         """
     )
 
